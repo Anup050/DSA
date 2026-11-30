@@ -1,16 +1,15 @@
 class Solution {
 public:
     int eraseOverlapIntervals(vector<vector<int>>& intervals) {
-        sort(begin(intervals), end(intervals));
         int count = 0;
-        int endInt = intervals[0][1];
+        sort(intervals.begin(), intervals.end());
+        int end = intervals[0][1];
         for(int i=1; i<intervals.size(); i++){
-            vector<int> p = intervals[i];
-            if(endInt <= p[0]){
-                endInt = p[1];
+            if(intervals[i][0] >= end){
+                end = intervals[i][1];
             }else{
                 count++;
-                endInt = min(endInt, p[1]);
+                end = min(end, intervals[i][1]);
             }
         }
         return count;
