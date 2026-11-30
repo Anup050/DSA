@@ -1,20 +1,17 @@
 class Solution {
 public:
     int canCompleteCircuit(vector<int>& gas, vector<int>& cost) {
-        int tsum=0;
-        int tank=0;
-        int n=gas.size();
-        int idx=0;
-        for(int i=0;i<n;i++){
-            int diff=gas[i]-cost[i];
-            tsum+=diff;
-            tank+=diff;
-            if(tank<0){
-                tank=0;
-                idx=i+1;
+        int totalGas = 0;
+        int currGas = 0;
+        int idx = 0;
+        for(int i=0; i<gas.size(); i++){
+            totalGas += (gas[i] - cost[i]);
+            currGas += (gas[i] - cost[i]);
+            if(currGas < 0){
+                idx = i+1;
+                currGas = 0;
             }
         }
-        if(tsum>=0) return idx;
-        else return -1;
+        return (totalGas < 0) ? -1 : idx;
     }
 };
