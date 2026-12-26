@@ -8,14 +8,11 @@ public:
         int start = intervals[0][0];
         int end   = intervals[0][1];
         for(int i=1; i<n; i++){
-            int newStart = intervals[i][0];
-            int newEnd   = intervals[i][1];
-            if(end >= newStart)end = max(end, newEnd);
-            else{
+            if(end < intervals[i][0]){
                 ans.push_back({start,end});
-                start = newStart;
-                end   = newEnd;
+                start = intervals[i][0];
             }
+            end = max(end, intervals[i][1]);
         }
         ans.push_back({start,end});
         return ans;
