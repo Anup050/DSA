@@ -252,6 +252,7 @@
 | [3798-largest-even-number](https://github.com/Anup050/DSA/tree/master/3798-largest-even-number) |
 | [3811-reverse-degree-of-a-string](https://github.com/Anup050/DSA/tree/master/3811-reverse-degree-of-a-string) |
 | [3872-find-most-frequent-vowel-and-consonant](https://github.com/Anup050/DSA/tree/master/3872-find-most-frequent-vowel-and-consonant) |
+| [3894-traffic-signal-color](https://github.com/Anup050/DSA/tree/master/3894-traffic-signal-color) |
 | [3983-subsequence-after-one-replacement](https://github.com/Anup050/DSA/tree/master/3983-subsequence-after-one-replacement) |
 ## Linked List
 |  |
@@ -864,6 +865,7 @@
 | [3867-sum-of-gcd-of-formed-pairs](https://github.com/Anup050/DSA/tree/master/3867-sum-of-gcd-of-formed-pairs) |
 | [3869-smallest-index-with-digit-sum-equal-to-index](https://github.com/Anup050/DSA/tree/master/3869-smallest-index-with-digit-sum-equal-to-index) |
 | [3870-count-commas-in-range](https://github.com/Anup050/DSA/tree/master/3870-count-commas-in-range) |
+| [3894-traffic-signal-color](https://github.com/Anup050/DSA/tree/master/3894-traffic-signal-color) |
 | [3918-check-divisibility-by-digit-sum-and-product](https://github.com/Anup050/DSA/tree/master/3918-check-divisibility-by-digit-sum-and-product) |
 | [3995-gcd-of-odd-and-even-sums](https://github.com/Anup050/DSA/tree/master/3995-gcd-of-odd-and-even-sums) |
 | [4051-remove-zeros-in-decimal-representation](https://github.com/Anup050/DSA/tree/master/4051-remove-zeros-in-decimal-representation) |
@@ -1578,6 +1580,7 @@
 | [3811-reverse-degree-of-a-string](https://github.com/Anup050/DSA/tree/master/3811-reverse-degree-of-a-string) |
 | [3842-toggle-light-bulbs](https://github.com/Anup050/DSA/tree/master/3842-toggle-light-bulbs) |
 | [3867-sum-of-gcd-of-formed-pairs](https://github.com/Anup050/DSA/tree/master/3867-sum-of-gcd-of-formed-pairs) |
+| [3894-traffic-signal-color](https://github.com/Anup050/DSA/tree/master/3894-traffic-signal-color) |
 | [4051-remove-zeros-in-decimal-representation](https://github.com/Anup050/DSA/tree/master/4051-remove-zeros-in-decimal-representation) |
 ## Matrix
 |  |
